@@ -1,3 +1,3 @@
-Olá, meu nome é Thaíssa
+Olá, meu nome é Thaíssa Santos de Almeida
 Estou praticando e relembrando conceitos da aula de Git e GitHub
 Olá, estou criando uma nova linha 
